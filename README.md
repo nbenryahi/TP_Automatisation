@@ -21,7 +21,6 @@ TP_Automatisation/
 │   ├── reporter.py        --> Export des synthèses en CSV et JSON
 │   ├── notifier.py        --> Affichage console + envoi Webhook (HTTP POST)
 │   ├── alerts_sample.json --> Jeu de test complet de 137 alertes Wazuh
-│   ├── COMPTE_RENDU_TP_AUTOMATISATION.pdf --> Rapport officiel rédigé (4 pages)
 │   ├── images/            --> Captures d'écran de validation (Terminal, Webhook, Excel)
 │   └── reports/           --> Rapports générés lors des tests
 │
