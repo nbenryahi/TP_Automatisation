@@ -26,6 +26,12 @@ wheels/
 venv/
 ENV/
 
+# Compte Rendu (livrables Classroom, hors repo GitHub)
+COMPTE_RENDU*
+*.docx
+*.pdf
+reports/
+
 # Secrets & Environment
 .env
 .env.*
