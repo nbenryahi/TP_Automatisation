@@ -43,3 +43,4 @@ secrets.json
 *.swp
 *.swo
 doc_images/
+create_word_reports.py
