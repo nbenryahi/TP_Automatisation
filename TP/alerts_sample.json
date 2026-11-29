@@ -1,0 +1,4773 @@
+[
+  {
+    "id": "17949110001.291847",
+    "timestamp": "2026-11-24T08:05:09.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald",
+    "full_log": "sshd[20000]: Failed password for invalid user root from 203.0.113.45 port 42000 ssh2"
+  },
+  {
+    "id": "17949110002.722517",
+    "timestamp": "2026-11-24T08:06:18.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "admin"
+    },
+    "location": "journald",
+    "full_log": "sshd[20001]: Failed password for invalid user admin from 203.0.113.45 port 42001 ssh2"
+  },
+  {
+    "id": "17949110003.474022",
+    "timestamp": "2026-11-24T08:07:23.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "kali"
+    },
+    "location": "journald",
+    "full_log": "sshd[20002]: Failed password for invalid user kali from 203.0.113.45 port 42002 ssh2"
+  },
+  {
+    "id": "17949110004.819125",
+    "timestamp": "2026-11-24T08:08:28.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "test"
+    },
+    "location": "journald",
+    "full_log": "sshd[20003]: Failed password for invalid user test from 203.0.113.45 port 42003 ssh2"
+  },
+  {
+    "id": "17949110005.745362",
+    "timestamp": "2026-11-24T08:09:40.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "oracle"
+    },
+    "location": "journald",
+    "full_log": "sshd[20004]: Failed password for invalid user oracle from 203.0.113.45 port 42004 ssh2"
+  },
+  {
+    "id": "17949110006.464176",
+    "timestamp": "2026-11-24T08:10:45.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "postgres"
+    },
+    "location": "journald",
+    "full_log": "sshd[20005]: Failed password for invalid user postgres from 203.0.113.45 port 42005 ssh2"
+  },
+  {
+    "id": "17949110007.977383",
+    "timestamp": "2026-11-24T08:11:49.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "ubuntu"
+    },
+    "location": "journald",
+    "full_log": "sshd[20006]: Failed password for invalid user ubuntu from 203.0.113.45 port 42006 ssh2"
+  },
+  {
+    "id": "17949110008.688928",
+    "timestamp": "2026-11-24T08:13:03.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "deploy"
+    },
+    "location": "journald",
+    "full_log": "sshd[20007]: Failed password for invalid user deploy from 203.0.113.45 port 42007 ssh2"
+  },
+  {
+    "id": "17949110009.910415",
+    "timestamp": "2026-11-24T08:14:11.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "guest"
+    },
+    "location": "journald",
+    "full_log": "sshd[20008]: Failed password for invalid user guest from 203.0.113.45 port 42008 ssh2"
+  },
+  {
+    "id": "17949110010.190174",
+    "timestamp": "2026-11-24T08:15:16.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "user"
+    },
+    "location": "journald",
+    "full_log": "sshd[20009]: Failed password for invalid user user from 203.0.113.45 port 42009 ssh2"
+  },
+  {
+    "id": "17949110011.783571",
+    "timestamp": "2026-11-24T08:16:22.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "git"
+    },
+    "location": "journald",
+    "full_log": "sshd[20010]: Failed password for invalid user git from 203.0.113.45 port 42010 ssh2"
+  },
+  {
+    "id": "17949110012.174393",
+    "timestamp": "2026-11-24T08:17:36.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "ftpuser"
+    },
+    "location": "journald",
+    "full_log": "sshd[20011]: Failed password for invalid user ftpuser from 203.0.113.45 port 42011 ssh2"
+  },
+  {
+    "id": "17949110013.617267",
+    "timestamp": "2026-11-24T08:18:44.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "backup"
+    },
+    "location": "journald",
+    "full_log": "sshd[20012]: Failed password for invalid user backup from 203.0.113.45 port 42012 ssh2"
+  },
+  {
+    "id": "17949110014.908364",
+    "timestamp": "2026-11-24T08:19:52.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "support"
+    },
+    "location": "journald",
+    "full_log": "sshd[20013]: Failed password for invalid user support from 203.0.113.45 port 42013 ssh2"
+  },
+  {
+    "id": "17949110015.495306",
+    "timestamp": "2026-11-24T08:20:55.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "service"
+    },
+    "location": "journald",
+    "full_log": "sshd[20014]: Failed password for invalid user service from 203.0.113.45 port 42014 ssh2"
+  },
+  {
+    "id": "17949110016.662809",
+    "timestamp": "2026-11-24T08:22:10.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "operator"
+    },
+    "location": "journald",
+    "full_log": "sshd[20015]: Failed password for invalid user operator from 203.0.113.45 port 42015 ssh2"
+  },
+  {
+    "id": "17949110017.517749",
+    "timestamp": "2026-11-24T08:23:18.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "sysadmin"
+    },
+    "location": "journald",
+    "full_log": "sshd[20016]: Failed password for invalid user sysadmin from 203.0.113.45 port 42016 ssh2"
+  },
+  {
+    "id": "17949110018.392509",
+    "timestamp": "2026-11-24T08:24:23.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "developer"
+    },
+    "location": "journald",
+    "full_log": "sshd[20017]: Failed password for invalid user developer from 203.0.113.45 port 42017 ssh2"
+  },
+  {
+    "id": "17949110132.842942",
+    "timestamp": "2026-11-24T08:25:00.000Z",
+    "rule": {
+      "id": "550",
+      "level": 7,
+      "description": "Integrity checksum changed for /opt/app/app.conf",
+      "groups": [
+        "ossec",
+        "syscheck"
+      ],
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "syscheck": {
+      "path": "/opt/app/app.conf",
+      "event": "modified",
+      "mode": "realtime",
+      "changed_attributes": [
+        "size",
+        "mtime",
+        "md5",
+        "sha256"
+      ]
+    },
+    "location": "syscheck"
+  },
+  {
+    "id": "17949110019.150847",
+    "timestamp": "2026-11-24T08:25:27.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "jenkins"
+    },
+    "location": "journald",
+    "full_log": "sshd[20018]: Failed password for invalid user jenkins from 203.0.113.45 port 42018 ssh2"
+  },
+  {
+    "id": "17949110020.851612",
+    "timestamp": "2026-11-24T08:26:35.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "ansible"
+    },
+    "location": "journald",
+    "full_log": "sshd[20019]: Failed password for invalid user ansible from 203.0.113.45 port 42019 ssh2"
+  },
+  {
+    "id": "17949110021.394129",
+    "timestamp": "2026-11-24T08:27:48.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "mysql"
+    },
+    "location": "journald",
+    "full_log": "sshd[20020]: Failed password for invalid user mysql from 203.0.113.45 port 42020 ssh2"
+  },
+  {
+    "id": "17949110022.865361",
+    "timestamp": "2026-11-24T08:28:57.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "nagios"
+    },
+    "location": "journald",
+    "full_log": "sshd[20021]: Failed password for invalid user nagios from 203.0.113.45 port 42021 ssh2"
+  },
+  {
+    "id": "17949110023.658306",
+    "timestamp": "2026-11-24T08:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "ftp"
+    },
+    "location": "journald",
+    "full_log": "sshd[20022]: Failed password for invalid user ftp from 203.0.113.45 port 42022 ssh2"
+  },
+  {
+    "id": "17949110133.153159",
+    "timestamp": "2026-11-24T08:30:00.000Z",
+    "rule": {
+      "id": "550",
+      "level": 7,
+      "description": "Integrity checksum changed for /opt/app/app.conf",
+      "groups": [
+        "ossec",
+        "syscheck"
+      ],
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "syscheck": {
+      "path": "/opt/app/app.conf",
+      "event": "modified",
+      "mode": "realtime",
+      "changed_attributes": [
+        "size",
+        "mtime",
+        "md5",
+        "sha256"
+      ]
+    },
+    "location": "syscheck"
+  },
+  {
+    "id": "17949110024.240478",
+    "timestamp": "2026-11-24T08:31:06.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "mail"
+    },
+    "location": "journald",
+    "full_log": "sshd[20023]: Failed password for invalid user mail from 203.0.113.45 port 42023 ssh2"
+  },
+  {
+    "id": "17949110025.549014",
+    "timestamp": "2026-11-24T08:32:15.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "supervisor"
+    },
+    "location": "journald",
+    "full_log": "sshd[20024]: Failed password for invalid user supervisor from 203.0.113.45 port 42024 ssh2"
+  },
+  {
+    "id": "17949110026.876334",
+    "timestamp": "2026-11-24T08:33:24.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanner"
+    },
+    "location": "journald",
+    "full_log": "sshd[20025]: Failed password for invalid user scanner from 203.0.113.45 port 42025 ssh2"
+  },
+  {
+    "id": "17949110027.793580",
+    "timestamp": "2026-11-24T08:34:36.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "manager"
+    },
+    "location": "journald",
+    "full_log": "sshd[20026]: Failed password for invalid user manager from 203.0.113.45 port 42026 ssh2"
+  },
+  {
+    "id": "17949110134.772482",
+    "timestamp": "2026-11-24T08:35:00.000Z",
+    "rule": {
+      "id": "550",
+      "level": 7,
+      "description": "Integrity checksum changed for /opt/app/app.conf",
+      "groups": [
+        "ossec",
+        "syscheck"
+      ],
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "syscheck": {
+      "path": "/opt/app/app.conf",
+      "event": "modified",
+      "mode": "realtime",
+      "changed_attributes": [
+        "size",
+        "mtime",
+        "md5",
+        "sha256"
+      ]
+    },
+    "location": "syscheck"
+  },
+  {
+    "id": "17949110028.943461",
+    "timestamp": "2026-11-24T08:35:44.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald",
+    "full_log": "sshd[20027]: Failed password for invalid user root from 203.0.113.45 port 42027 ssh2"
+  },
+  {
+    "id": "17949110029.906293",
+    "timestamp": "2026-11-24T08:36:54.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "admin"
+    },
+    "location": "journald",
+    "full_log": "sshd[20028]: Failed password for invalid user admin from 203.0.113.45 port 42028 ssh2"
+  },
+  {
+    "id": "17949110030.749006",
+    "timestamp": "2026-11-24T08:38:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "kali"
+    },
+    "location": "journald",
+    "full_log": "sshd[20029]: Failed password for invalid user kali from 203.0.113.45 port 42029 ssh2"
+  },
+  {
+    "id": "17949110031.286442",
+    "timestamp": "2026-11-24T08:39:07.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "test"
+    },
+    "location": "journald",
+    "full_log": "sshd[20030]: Failed password for invalid user test from 203.0.113.45 port 42030 ssh2"
+  },
+  {
+    "id": "17949110036.284035",
+    "timestamp": "2026-11-24T08:40:00.000Z",
+    "rule": {
+      "id": "2502",
+      "level": 10,
+      "description": "syslog: User missed the password more than one time",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110032.620814",
+    "timestamp": "2026-11-24T08:40:18.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "oracle"
+    },
+    "location": "journald",
+    "full_log": "sshd[20031]: Failed password for invalid user oracle from 203.0.113.45 port 42031 ssh2"
+  },
+  {
+    "id": "17949110033.112074",
+    "timestamp": "2026-11-24T08:41:22.000Z",
+    "rule": {
+      "id": "5503",
+      "level": 5,
+      "description": "PAM: User login failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "postgres"
+    },
+    "location": "journald",
+    "full_log": "sshd[20032]: Failed password for invalid user postgres from 203.0.113.45 port 42032 ssh2"
+  },
+  {
+    "id": "17949110135.659019",
+    "timestamp": "2026-11-24T08:42:00.000Z",
+    "rule": {
+      "id": "5404",
+      "level": 10,
+      "description": "Three failed attempts to run sudo",
+      "groups": [
+        "syslog",
+        "sudo"
+      ],
+      "mitre": {
+        "id": [
+          "T1548.003"
+        ],
+        "tactic": [
+          "Privilege Escalation"
+        ],
+        "technique": [
+          "Sudo and Sudo Caching"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "dstuser": "root"
+    },
+    "location": "journald",
+    "full_log": "kali : 3 incorrect password attempts ; TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/ls"
+  },
+  {
+    "id": "17949110034.921349",
+    "timestamp": "2026-11-24T08:42:30.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "ubuntu"
+    },
+    "location": "journald",
+    "full_log": "sshd[20033]: Failed password for invalid user ubuntu from 203.0.113.45 port 42033 ssh2"
+  },
+  {
+    "id": "17949110037.926720",
+    "timestamp": "2026-11-24T08:43:00.000Z",
+    "rule": {
+      "id": "2502",
+      "level": 10,
+      "description": "syslog: User missed the password more than one time",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110035.889070",
+    "timestamp": "2026-11-24T08:43:42.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "deploy"
+    },
+    "location": "journald",
+    "full_log": "sshd[20034]: Failed password for invalid user deploy from 203.0.113.45 port 42034 ssh2"
+  },
+  {
+    "id": "17949110038.530189",
+    "timestamp": "2026-11-24T08:46:00.000Z",
+    "rule": {
+      "id": "5712",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110039.603003",
+    "timestamp": "2026-11-24T08:49:00.000Z",
+    "rule": {
+      "id": "5720",
+      "level": 10,
+      "description": "sshd: Multiple authentication failures from same IP.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "root"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110040.396519",
+    "timestamp": "2026-11-24T09:10:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_0"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110084.937242",
+    "timestamp": "2026-11-24T09:10:00.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Administrator)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Administrator",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Administrator",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110056.641896",
+    "timestamp": "2026-11-24T09:10:03.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 400 (Bad Request).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/index.php?id=1'",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110057.595875",
+    "timestamp": "2026-11-24T09:11:13.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/api/search?q=UNION+SELECT+null,username,password+FROM+users--",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110041.120484",
+    "timestamp": "2026-11-24T09:11:35.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_1"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110085.760942",
+    "timestamp": "2026-11-24T09:11:35.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (nouha)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "nouha",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "nouha",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110058.944190",
+    "timestamp": "2026-11-24T09:12:29.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Path traversal attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/../../../../etc/passwd",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110042.605488",
+    "timestamp": "2026-11-24T09:13:10.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_2"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110086.942026",
+    "timestamp": "2026-11-24T09:13:10.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Guest)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Guest",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Guest",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110059.478476",
+    "timestamp": "2026-11-24T09:13:40.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/login.php?user=' OR '1'='1",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110043.657355",
+    "timestamp": "2026-11-24T09:14:45.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_3"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110087.944479",
+    "timestamp": "2026-11-24T09:14:45.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (BackupAdmin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "BackupAdmin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "BackupAdmin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110060.929928",
+    "timestamp": "2026-11-24T09:14:52.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.env",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110136.325650",
+    "timestamp": "2026-11-24T09:15:00.000Z",
+    "rule": {
+      "id": "92031",
+      "level": 3,
+      "description": "Discovery activity executed",
+      "groups": [
+        "windows",
+        "sysmon",
+        "sysmon_process-anomalies"
+      ]
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "win": {
+        "system": {
+          "eventID": "1",
+          "channel": "Microsoft-Windows-Sysmon/Operational"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\SysWOW64\\net1.exe",
+          "commandLine": "C:\\WINDOWS\\system32\\net1 user",
+          "currentDirectory": "C:\\Program Files (x86)\\ossec-agent\\"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110061.106022",
+    "timestamp": "2026-11-24T09:16:05.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/wp-admin/install.php",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110044.100044",
+    "timestamp": "2026-11-24T09:16:20.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_4"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110088.781114",
+    "timestamp": "2026-11-24T09:16:20.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Support)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Support",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Support",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110062.560821",
+    "timestamp": "2026-11-24T09:17:15.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Directory traversal attack detected.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/static/../../etc/shadow",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110045.773639",
+    "timestamp": "2026-11-24T09:17:55.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_5"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110089.292798",
+    "timestamp": "2026-11-24T09:17:55.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (SQLService)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "SQLService",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "SQLService",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110063.266828",
+    "timestamp": "2026-11-24T09:18:26.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.git/config",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110046.648994",
+    "timestamp": "2026-11-24T09:19:30.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_6"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110090.116659",
+    "timestamp": "2026-11-24T09:19:30.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Admin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Admin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Admin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110064.506930",
+    "timestamp": "2026-11-24T09:19:39.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt in POST parameter.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/v1/auth/token",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110065.379038",
+    "timestamp": "2026-11-24T09:20:51.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 400 (Bad Request).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/index.php?id=1'",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110047.222605",
+    "timestamp": "2026-11-24T09:21:05.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_7"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110091.154046",
+    "timestamp": "2026-11-24T09:21:05.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (DomainAdmin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "DomainAdmin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "DomainAdmin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110066.388136",
+    "timestamp": "2026-11-24T09:22:05.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/api/search?q=UNION+SELECT+null,username,password+FROM+users--",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110048.877534",
+    "timestamp": "2026-11-24T09:22:40.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_8"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110092.901163",
+    "timestamp": "2026-11-24T09:22:40.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Administrator)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Administrator",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Administrator",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110067.683286",
+    "timestamp": "2026-11-24T09:23:13.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Path traversal attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/../../../../etc/passwd",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110049.636021",
+    "timestamp": "2026-11-24T09:24:15.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_9"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110093.484629",
+    "timestamp": "2026-11-24T09:24:15.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (nouha)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "nouha",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "nouha",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110068.606925",
+    "timestamp": "2026-11-24T09:24:29.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/login.php?user=' OR '1'='1",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110102.669198",
+    "timestamp": "2026-11-24T09:25:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110137.450478",
+    "timestamp": "2026-11-24T09:25:00.000Z",
+    "rule": {
+      "id": "92031",
+      "level": 3,
+      "description": "Discovery activity executed",
+      "groups": [
+        "windows",
+        "sysmon",
+        "sysmon_process-anomalies"
+      ]
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "win": {
+        "system": {
+          "eventID": "1",
+          "channel": "Microsoft-Windows-Sysmon/Operational"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\SysWOW64\\net1.exe",
+          "commandLine": "C:\\WINDOWS\\system32\\net1 user",
+          "currentDirectory": "C:\\Program Files (x86)\\ossec-agent\\"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110069.622783",
+    "timestamp": "2026-11-24T09:25:40.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.env",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110050.272829",
+    "timestamp": "2026-11-24T09:25:50.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_10"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110094.745856",
+    "timestamp": "2026-11-24T09:25:50.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Guest)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Guest",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Guest",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110070.832282",
+    "timestamp": "2026-11-24T09:26:53.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/wp-admin/install.php",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110051.481157",
+    "timestamp": "2026-11-24T09:27:25.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_11"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110095.948798",
+    "timestamp": "2026-11-24T09:27:25.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (BackupAdmin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "BackupAdmin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "BackupAdmin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110103.845832",
+    "timestamp": "2026-11-24T09:28:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110071.154581",
+    "timestamp": "2026-11-24T09:28:05.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Directory traversal attack detected.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/static/../../etc/shadow",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110052.965133",
+    "timestamp": "2026-11-24T09:29:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_12"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110096.826589",
+    "timestamp": "2026-11-24T09:29:00.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Support)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Support",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Support",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110072.452566",
+    "timestamp": "2026-11-24T09:29:17.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.git/config",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110073.166969",
+    "timestamp": "2026-11-24T09:30:29.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt in POST parameter.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/v1/auth/token",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110053.784383",
+    "timestamp": "2026-11-24T09:30:35.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_13"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110097.944582",
+    "timestamp": "2026-11-24T09:30:35.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (SQLService)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "SQLService",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "SQLService",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110104.271657",
+    "timestamp": "2026-11-24T09:31:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110074.489865",
+    "timestamp": "2026-11-24T09:31:39.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 400 (Bad Request).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/index.php?id=1'",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110054.564667",
+    "timestamp": "2026-11-24T09:32:10.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_14"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110098.553943",
+    "timestamp": "2026-11-24T09:32:10.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Admin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Admin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Admin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110075.316966",
+    "timestamp": "2026-11-24T09:32:52.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/api/search?q=UNION+SELECT+null,username,password+FROM+users--",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110055.758811",
+    "timestamp": "2026-11-24T09:33:45.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "203.0.113.45",
+      "srcuser": "scanbot_15"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110099.728897",
+    "timestamp": "2026-11-24T09:33:45.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (DomainAdmin)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "DomainAdmin",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "DomainAdmin",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110105.109870",
+    "timestamp": "2026-11-24T09:34:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110076.920823",
+    "timestamp": "2026-11-24T09:34:05.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Path traversal attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/../../../../etc/passwd",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110077.882536",
+    "timestamp": "2026-11-24T09:35:15.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/login.php?user=' OR '1'='1",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110100.728387",
+    "timestamp": "2026-11-24T09:35:20.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (Administrator)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "Administrator",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "Administrator",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110078.569060",
+    "timestamp": "2026-11-24T09:36:26.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.env",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110101.627257",
+    "timestamp": "2026-11-24T09:36:55.000Z",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Windows logon failure: Unknown user name or bad password (nouha)",
+      "groups": [
+        "windows",
+        "security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "198.51.100.201",
+      "srcuser": "nouha",
+      "win": {
+        "system": {
+          "eventID": "4625",
+          "channel": "Security",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "targetUserName": "nouha",
+          "ipAddress": "198.51.100.201",
+          "logonType": "3"
+        }
+      }
+    },
+    "location": "Security"
+  },
+  {
+    "id": "17949110106.698501",
+    "timestamp": "2026-11-24T09:37:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110079.254151",
+    "timestamp": "2026-11-24T09:37:38.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/wp-admin/install.php",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110080.488972",
+    "timestamp": "2026-11-24T09:38:53.000Z",
+    "rule": {
+      "id": "31101",
+      "level": 7,
+      "description": "Directory traversal attack detected.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/static/../../etc/shadow",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110107.109346",
+    "timestamp": "2026-11-24T09:40:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110081.420159",
+    "timestamp": "2026-11-24T09:40:02.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 404 (Not Found).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/.git/config",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110082.227542",
+    "timestamp": "2026-11-24T09:41:13.000Z",
+    "rule": {
+      "id": "31103",
+      "level": 8,
+      "description": "SQL injection attempt in POST parameter.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/v1/auth/token",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110083.184575",
+    "timestamp": "2026-11-24T09:42:25.000Z",
+    "rule": {
+      "id": "31106",
+      "level": 5,
+      "description": "A web attack returned code 400 (Bad Request).",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-web-01",
+      "ip": "192.168.83.135"
+    },
+    "data": {
+      "srcip": "45.33.32.156",
+      "url": "/index.php?id=1'",
+      "protocol": "GET",
+      "id": "400"
+    },
+    "location": "/var/log/nginx/access.log"
+  },
+  {
+    "id": "17949110108.480651",
+    "timestamp": "2026-11-24T09:43:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110109.724413",
+    "timestamp": "2026-11-24T09:46:00.000Z",
+    "rule": {
+      "id": "100100",
+      "level": 7,
+      "description": "Sysmon - Network connection by PowerShell to 185.220.101.5:443",
+      "groups": [
+        "sysmon",
+        "sysmon_event3",
+        "local"
+      ],
+      "mitre": {
+        "id": [
+          "T1071.001"
+        ],
+        "tactic": [
+          "Command and Control"
+        ],
+        "technique": [
+          "Web Protocols"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "WIN_LAB",
+      "ip": "192.168.83.1"
+    },
+    "data": {
+      "srcip": "185.220.101.5",
+      "win": {
+        "system": {
+          "eventID": "3",
+          "channel": "Microsoft-Windows-Sysmon/Operational",
+          "computer": "Nouhaida-PC"
+        },
+        "eventdata": {
+          "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "destinationIp": "185.220.101.5",
+          "destinationPort": "443",
+          "user": "Nouhaida-PC\\nouha"
+        }
+      }
+    },
+    "location": "Microsoft-Windows-Sysmon/Operational"
+  },
+  {
+    "id": "17949110110.102827",
+    "timestamp": "2026-11-24T10:02:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_0"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110111.257059",
+    "timestamp": "2026-11-24T10:04:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_1"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110112.235449",
+    "timestamp": "2026-11-24T10:06:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_2"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110113.401123",
+    "timestamp": "2026-11-24T10:08:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_3"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110114.212012",
+    "timestamp": "2026-11-24T10:10:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_4"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110115.316731",
+    "timestamp": "2026-11-24T10:12:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_5"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110116.462122",
+    "timestamp": "2026-11-24T10:14:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "82.165.197.1",
+      "srcuser": "scanner_6"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110117.390726",
+    "timestamp": "2026-11-24T10:15:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110118.625321",
+    "timestamp": "2026-11-24T10:17:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110119.626412",
+    "timestamp": "2026-11-24T10:19:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110120.285502",
+    "timestamp": "2026-11-24T10:21:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110121.222788",
+    "timestamp": "2026-11-24T10:23:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110122.320144",
+    "timestamp": "2026-11-24T10:25:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "004",
+      "name": "srv-db-prod-03",
+      "ip": "192.168.83.140"
+    },
+    "data": {
+      "srcip": "91.240.118.172",
+      "srcuser": "postgres"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110123.749186",
+    "timestamp": "2026-11-24T10:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "192.0.2.88",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110126.556003",
+    "timestamp": "2026-11-24T10:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "198.51.100.9",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110128.889654",
+    "timestamp": "2026-11-24T10:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "185.190.140.22",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110130.456850",
+    "timestamp": "2026-11-24T10:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "103.205.12.8",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110131.357066",
+    "timestamp": "2026-11-24T10:30:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "194.26.29.112",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110124.998854",
+    "timestamp": "2026-11-24T10:33:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "192.0.2.88",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110127.176541",
+    "timestamp": "2026-11-24T10:33:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "198.51.100.9",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110129.420650",
+    "timestamp": "2026-11-24T10:33:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "185.190.140.22",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  },
+  {
+    "id": "17949110125.940673",
+    "timestamp": "2026-11-24T10:36:00.000Z",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "LINUX_KALI",
+      "ip": "192.168.83.132"
+    },
+    "data": {
+      "srcip": "192.0.2.88",
+      "srcuser": "probe"
+    },
+    "location": "journald"
+  }
+]

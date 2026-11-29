@@ -1,0 +1,189 @@
+[
+  {
+    "src_ip": "203.0.113.45",
+    "period": "2026-11-24T08:00:00+00:00",
+    "count": 39,
+    "max_severity": 10,
+    "hosts": [
+      "LINUX_KALI",
+      "srv-db-prod-03"
+    ],
+    "rules": [
+      "2502",
+      "5503",
+      "5710",
+      "5712",
+      "5720"
+    ],
+    "reputation": "high_risk",
+    "score": 90,
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-24T09:00:00+00:00",
+    "count": 28,
+    "max_severity": 8,
+    "hosts": [
+      "srv-web-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "31106"
+    ],
+    "reputation": "high_risk",
+    "score": 90,
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.201",
+    "period": "2026-11-24T09:00:00+00:00",
+    "count": 18,
+    "max_severity": 5,
+    "hosts": [
+      "WIN_LAB"
+    ],
+    "rules": [
+      "60122"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "enriched": true
+  },
+  {
+    "src_ip": "203.0.113.45",
+    "period": "2026-11-24T09:00:00+00:00",
+    "count": 16,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.5",
+    "period": "2026-11-24T09:00:00+00:00",
+    "count": 8,
+    "max_severity": 7,
+    "hosts": [
+      "WIN_LAB"
+    ],
+    "rules": [
+      "100100"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "enriched": true
+  },
+  {
+    "src_ip": "82.165.197.1",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 7,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "enriched": true
+  },
+  {
+    "src_ip": "91.240.118.172",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 6,
+    "max_severity": 5,
+    "hosts": [
+      "srv-db-prod-03"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "enriched": true
+  },
+  {
+    "src_ip": "192.0.2.88",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 3,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "enriched": true
+  },
+  {
+    "src_ip": "185.190.140.22",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 2,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.9",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 2,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "enriched": true
+  },
+  {
+    "src_ip": "103.205.12.8",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.112",
+    "period": "2026-11-24T10:00:00+00:00",
+    "count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "LINUX_KALI"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "enriched": true
+  }
+]
